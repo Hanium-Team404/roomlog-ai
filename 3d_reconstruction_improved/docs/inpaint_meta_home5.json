@@ -1,0 +1,38 @@
+{
+ "params": {
+  "scene": "home5_1012_1834",
+  "tag": "",
+  "tsdf_tag": null,
+  "scene_tag": "",
+  "res": 768,
+  "fov": 55.0,
+  "min_faces": 20,
+  "max_mask_ratio": 0.2,
+  "min_hit_px": 400,
+  "min_depth": 0.3,
+  "n_candidates": 120,
+  "grid_candidates": [
+   6,
+   3,
+   6
+  ],
+  "passes": 8,
+  "min_gain": 0.005,
+  "chunk_faces": 500,
+  "chunk_size": 0.8,
+  "refine_chunk": 0.5,
+  "refine_min_faces": 5,
+  "refine_min_hit_px": 50,
+  "dilate_iters": 2,
+  "border_kernel": 7,
+  "debug": 8,
+  "dry_run": false,
+  "results_root": "results"
+ },
+ "n_unseen_faces": 68720,
+ "n_targets": 103,
+ "n_targets_inpainted": 120,
+ "texel_fill_ratio": 0.4416133858410943,
+ "face_fill_ratio": 0.4434953434225844,
+ "dry_run": false
+}
